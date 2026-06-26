@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Donation Form</title>
+</head>
+
+<body>
+
+
+  <h1>Denotes Required Information</h1>
+
+  <form action="#" method="post">
+
+   
+      <legend>Doner Information</legend>
+
+      <table>
+        <tr>
+          <td><label for="firstName">First Name:<span>*</span></label></td>
+          <td><input type="text" id="firstName" name="firstName" required></td>
+        </tr>
+        <tr>
+          <td><label for="lastName">Last Name:<span>*</span></label></td>
+          <td><input type="text" id="lastName" name="lastName" required></td>
+        </tr>
+        <tr>
+          <td><label for="company">Company Name:</label></td>
+          <td><input type="text" id="company" name="company" required></td>
+        </tr>
+        <tr>
+          <td><label for="add1">Address 1:<span>*</span></label></td>
+          <td><input type="text" id="add1" name="add1" required></td>
+        </tr>
+        <tr>
+          <td><label for="add2"><span></span>Address 2:</label></td>
+          <td><input type="text" id="add2" name="add2" required></td>
+        </tr>
+        <tr>
+          <td><label for="city">City:<span>*</span></label></td>
+          <td><input type="text" id="city" name="city" required></td>
+        </tr>
+         <tr>
+          <td><label for="state">State:<span>*</span></label><br></td>
+          <td><select id="state" name="state">
+              <option value="">-- Please choose a State --</option>
+              <option value="Dhaka">Dhaka</option>
+              <option value="Chittagong">Chittagong</option>
+              <option value="Khulna">Khulna</option>
+            </select></td>
+        </tr>
+        <tr>
+          <td><label for="zip">Zip Code:<span>*</span></label></td>
+          <td><input type="zip" id="zip" name="zip" required></td>
+        </tr>
+        <td><label for="country">Country:<span>*</span></label><br></td>
+          <td><select id="country" name="country">
+              <option value="">-- Please choose a Country --</option>
+              <option value="bangladesh">Bangladesh</option>
+              <option value="portugal">Portugal</option>
+              <option value="france">France</option>
+            </select></td>
+            <tr>
+          <td><label for="phone">Phone Number:</label></td>
+          <td><input type="tel" id="phone" name="phone" required></td>
+        </tr>
+         <tr>
+          <td><label for="fax">Fax Number:</label></td>
+          <td><input type="tel" id="fax" name="fax" required></td>
+        </tr>
+         <tr>
+          <td><label for="email">Email:<span>*</span></label></td>
+          <td><input type="email" id="email" name="email" required></td>
+        </tr>
+        <tr>
+          <td><label>Donation Amount:<span>*</span></label><br>(Check a button or Type in your Amount)</label><br></td>
+          <td>
+            <label><input type="radio" name="donation" value="0" required> None</label>
+            <label><input type="radio" name="donation" value="10" > $10</label>
+            <label><input type="radio" name="donation" value="25" > $25</label>
+            <label><input type="radio" name="donation" value="50" > $50</label>
+            <label><input type="radio" name="donation" value="100" > $100</label>
+            <label><input type="radio" name="donation" value="other" > Other</label>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="other">Other Amount $<span>*</span></label></td>
+          <td><input type="other" id="other" name="other" required></td>
+        </tr>
+        <tr>
+          <td><label for="rec">Recurring Donation</label><br>(Check if Yes)</label><br></td>
+          <td>
+            <label><input type="checkbox" name="services" value="interest"> I am interested in Giving on a Regular Basis.</label>
+          </td>
+        
+        <tr>
+        <td><label for="monthlyamount">Monthly Credit Card $</label></td>
+        <td>
+          <input type="monthlyamount" id="monthlyamount" name="monthlyamount">For<input type="monthlyamount" id="monthlyamount" name="monthlyamount">Months
+        </td>
+      </tr>
+        
+      </table>
+    
+
+<h1>Honorarium and memorial Donation Information</h1>
+<form>
+  
+        <table>
+         <tr>
+          <td><label>I would like to make this Donation:</label></td>
+          <td>
+            <label><input type="radio" name="honor" value="0" required> To Honor</label><br>
+            <label><input type="radio" name="memory" value="10" > In memory of</label>
+          </td>
+        </tr>
+        <tr>
+          <td><label for="Name">Name:</label></td>
+          <td><input type="text" id="Name" name="Name" required></td>
+        </tr>
+        <tr>
+          <td><label for="ack">Acknowledgment Name:</label></td>
+          <td><input type="text" id="ack" name="ack" required></td>
+        </tr>
+        <tr>
+          <td><label for="addd">Address:</label></td>
+          <td><input type="text" id="addd" name="addd" required></td>
+        </tr>
+        <tr>
+          <td><label for="cityy">City:</label></td>
+          <td><input type="text" id="cityy" name="cityy" required></td>
+        </tr>
+        <tr>
+          <td><label for="statee">State:<span>*</span></label><br></td>
+          <td><select id="statee" name="statee">
+              <option value="">-- Please choose a State --</option>
+              <option value="Dhaka">Dhaka</option>
+              <option value="Chittagong">Chittagong</option>
+              <option value="Khulna">Khulna</option>
+            </select></td>
+        </tr>
+         <tr>
+          <td><label for="zipp">Zip :</label></td>
+          <td><input type="zipp" id="zipp" name="zipp" required></td>
+        </tr>
+
+
+        </table>
+  
+
+<h1>Additional Information</h1>
+
+    
+         <table>
+            <tr>
+          <td><label for="additional">Please Enter your name,Company or Organization as you would like it to appear in our publications.</label></td><br>
+        </tr>   
+
+        <tr>
+          <td><label for="firstName">First Name:<span>*</span></label><input type="text" id="firstName" name="firstName" required> </td>
+        </tr>
+
+        <tr>
+          <td>
+            <label><input type="checkbox" name="services" value="interest" required> I would like my gift to remain anonymous.</label><br>
+            <label><input type="checkbox" name="services" value="interest"> My employer offers a matching gift program. I will mail the matching gift form.</label><br>
+            <label><input type="checkbox" name="services" value="interest"> Please save the cost of acknowledging this gift by not mailing a thank you letter.</label>
+          </td>
+          </tr>
+
+           <tr>
+    <td>
+      <label for="comments">
+        Comments<br>
+        (Please type any questions or feedback here)
+      </label>
+    </td>
+
+    <td>
+      <textarea id="comments" name="comments" rows="5" cols="50"></textarea>
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+      <label>How may we contact you?</label>
+    </td>
+
+    <td>
+      <input type="checkbox" id="email" name="contact">
+      <label for="email">E-mail</label><br>
+
+      <input type="checkbox" id="mail" name="contact">
+      <label for="mail">Postal Mail</label><br>
+
+      <input type="checkbox" id="telephone" name="contact">
+      <label for="telephone">Telephone</label><br>
+
+      <input type="checkbox" id="fax" name="contact">
+      <label for="fax">Fax</label>
+    </td>
+  </tr>
+
+  <tr>
+    <td>
+      <label>
+        I would like to receive newsletters and information about special events by:
+      </label>
+    </td>
+
+    <td>
+      <input type="checkbox" id="newsEmail" name="newsletter">
+      <label for="newsEmail">E-mail</label><br>
+
+      <input type="checkbox" id="newsMail" name="newsletter">
+      <label for="newsMail">Postal Mail</label>
+    </td>
+  </tr>
+
+  <tr>
+    <td></td>
+
+    <td>
+      <input type="checkbox" id="volunteer" name="volunteer">
+      <label for="volunteer">
+        I would like information about volunteering with the organization.
+      </label>
+    </td>
+  </tr>
+
+  <tr>
+    <td></td>
+
+    <td>
+      <input type="reset" value="Reset">
+      <input type="submit" value="Continue">
+    </td>
+  </tr>
+        
+        
+        </table>
+            
+        
+  
+</form>
+
+  <footer>
+    <p><small>&copy; 2026 Mark Zuckerberg</small></p>
+  </footer>
+
+</body>
+
+</html>
